@@ -1,0 +1,208 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #faf8f4;
+  --bg-surface: #ffffff;
+  --bg-tint: #f2ede4;
+  --ink-primary: #1c1814;
+  --ink-secondary: #5e544b;
+  --ink-muted: #7a6f64;
+  --border-subtle: rgba(28, 24, 20, 0.1);
+  --border-strong: rgba(28, 24, 20, 0.18);
+  --brand-maroon: #6e1b22;
+  --brand-maroon-hover: #56141a;
+  --brand-maroon-soft: rgba(110, 27, 34, 0.08);
+  --brand-gold: #b4842e;
+  --brand-gold-soft: rgba(180, 132, 46, 0.14);
+
+  /* Emil Kowalski custom easing curves */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-telugu: 'Noto Sans Telugu', sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--bg-canvas);
+  color: var(--ink-primary);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.font-telugu {
+  font-family: var(--font-telugu);
+}
+
+/* Press feedback — Emil's tactile rule */
+.btn-press {
+  transition: transform 160ms var(--ease-out), background-color 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+
+.btn-press:active {
+  transform: scale(0.97);
+}
+
+/* Subtle interactive card lift gated behind fine pointer */
+.card-lift {
+  transition: transform 200ms var(--ease-out), box-shadow 200ms var(--ease-out), border-color 200ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 28px -12px rgba(28, 24, 20, 0.14);
+    border-color: rgba(110, 27, 34, 0.24);
+  }
+}
+
+.img-zoom {
+  transition: transform 420ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .img-zoom {
+    transform: scale(1.03);
+  }
+}
+
+/* Origin-aware dropdown */
+.nav-dropdown {
+  transform-origin: top center;
+  transition: opacity 160ms var(--ease-out), transform 180ms var(--ease-out);
+}
+
+/* Hero non-uniform staggered entrance (one-shot on load) */
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.hero-lead {
+  animation: heroRise 580ms var(--ease-out) both;
+}
+
+.hero-support-1 {
+  animation: heroRise 520ms var(--ease-out) 80ms both;
+}
+
+.hero-support-2 {
+  animation: heroRise 480ms var(--ease-out) 140ms both;
+}
+
+.hero-decor {
+  animation: heroFade 400ms ease both;
+}
+
+/* Flash News ticker — constant linear motion, pause on hover */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 42s linear infinite;
+}
+
+.ticker-wrap:hover .ticker-track,
+.ticker-wrap:focus-within .ticker-track {
+  animation-play-state: paused;
+}
+
+/* Subtle blur transition helper for rich crossfades */
+.blur-crossfade {
+  transition: opacity 240ms ease, filter 240ms ease;
+}
+
+/* Scrollbar polish */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(28, 24, 20, 0.18);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(110, 27, 34, 0.4);
+}
+
+/* Subtle decorative heritage ring rotation (constant linear motion) */
+@keyframes heritageSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.heritage-ring {
+  animation: heritageSpin 36s linear infinite;
+}
+
+/* Reduced motion discipline — fewer and gentler, not zero */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .heritage-ring {
+    animation: none;
+  }
+  .hero-lead,
+  .hero-support-1,
+  .hero-support-2,
+  .hero-decor {
+    animation: heroFade 220ms ease both;
+    transform: none !important;
+  }
+  .ticker-track {
+    animation: none;
+    overflow-x: auto;
+    width: auto;
+  }
+  .card-lift:hover,
+  .group:hover .img-zoom,
+  .btn-press:active {
+    transform: none !important;
+  }
+}
+
+/* Visible accessible focus ring */
+:focus-visible {
+  outline: 2px solid var(--brand-maroon);
+  outline-offset: 2px;
+}

@@ -1,0 +1,368 @@
+{
+  "university": {
+    "name": "Potti Sreeramulu Telugu University",
+    "officialTitle": "Suravaram Prathapa Reddy Telugu University",
+    "teluguName": "పొట్టి శ్రీరాములు తెలుగు విశ్వవిద్యాలయం",
+    "teluguOfficialTitle": "సురవరం ప్రతాపరెడ్డి తెలుగు విశ్వవిద్యాలయం",
+    "acronym": "PSTU",
+    "established": "2 December 1985",
+    "address": "Sai Nagar Road, Bachupally, Nizampeta Municipality, Medchal-Malkajgiri Dist., Hyderabad, Telangana, India – 500118",
+    "registrarPhone": "040-23059832",
+    "mailLoginUrl": "https://accounts.google.com/signin/v2/identifier?continue=https%3A%2F%2Fmail.google.com%2Fmail%2F&ltmpl=default&hd=teluguuniversity.ac.in&service=mail&sacu=1&rip=1&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+    "admissionPortalUrl": "https://www.pstucet.org/home.do",
+    "websiteUrl": "https://teluguuniversity.ac.in/",
+    "logo": "/images/pstu/official-emblem.png",
+    "logoAlt": "/images/pstu/logo.png",
+    "stats": [
+      { "label": "Established", "value": "1985", "detail": "2 December 1985 Act" },
+      { "label": "Campuses", "value": "5", "detail": "Across Telangana & AP" },
+      { "label": "Schools", "value": "6", "detail": "Arts, Language & Heritage" },
+      { "label": "Programmes", "value": "65+", "detail": "Ph.D. to Kalapravesika" }
+    ]
+  },
+  "heroSlides": [
+    {
+      "id": "bachupally",
+      "image": "/images/pstu/bachupally.jpg",
+      "kicker": "Main Campus · Hyderabad",
+      "title": "Preserving & Enriching Telugu Heritage",
+      "telugu": "తెలుగు భాష, సాహిత్యం, సంస్కృతి మరియు కళల విశ్వవిద్యాలయం",
+      "subtitle": "Suravaram Prathapa Reddy Telugu University unites classical scholarship with contemporary design, journalism, and performing arts."
+    },
+    {
+      "id": "academic",
+      "image": "/images/pstu/academic.jpg",
+      "kicker": "Academic Excellence",
+      "title": "Research, Fine Arts & Living Traditions",
+      "telugu": "శాస్త్రీయ కళలు, పరిశోధన మరియు ఆధునిక జ్ఞానం",
+      "subtitle": "Six specialized schools offering Ph.D., Postgraduate, Undergraduate, Diploma, Certificate, and Kalapravesika pathways."
+    },
+    {
+      "id": "kuchipudi",
+      "image": "/images/pstu/kuchipudi.jpg",
+      "kicker": "Siddendra Kala Peetham · Kuchipudi",
+      "title": "Where Classical Dance Lives On",
+      "telugu": "సిద్ధేంద్ర కళాపీఠం · కూచిపూడి",
+      "subtitle": "Dedicated to Kuchipudi Nrityam, Yakshaganam, Satwikabhinayam, and Annamayya Padanrityam."
+    },
+    {
+      "id": "cultural",
+      "image": "/images/pstu/slide.jpg",
+      "kicker": "University Panorama",
+      "title": "A Unique Language University Since 1985",
+      "telugu": "1985 నుండి తెలుగు భాషా వికాసానికి అంకితం",
+      "subtitle": "Bringing classical dance, music, theatre, folklore, and literature to students across urban, rural, and tribal communities."
+    },
+    {
+      "id": "campus-life",
+      "image": "/images/pstu/b11.jpg",
+      "kicker": "Lalithakala Kshetram · Hyderabad",
+      "title": "Bridging Past Legacy & Future Scholarship",
+      "telugu": "లలితకళా క్షేత్రం · హైదరాబాద్",
+      "subtitle": "Advancing Telugu as a language of modern knowledge, translation, epigraphy, and creative media."
+    }
+  ],
+  "flashNews": [
+    {
+      "id": "fn-1",
+      "badge": "NEW",
+      "title": "SPRTU – Ph.D. Admission Notification (2025–26): Guidelines & Application Form",
+      "date": "Feb 2026",
+      "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/02/SPRTU-Ph.D.-Guidelines.pdf"
+    },
+    {
+      "id": "fn-2",
+      "badge": "AWARD",
+      "title": "తెలుగు విశ్వవిద్యాలయం సాహితీ పురస్కారం Application Form (2026 & 2027)",
+      "date": "Dec 2026",
+      "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/12/award-application-form.pdf"
+    },
+    {
+      "id": "fn-3",
+      "badge": "RESULTS",
+      "title": "Govt. Music & Dance Colleges Certificate & Diploma Instant Practical Results 2025–26",
+      "date": "Dec 2026",
+      "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/12/GMDC-Certificate-Diploma-Courses-Instant-Practical-Results-2025-26.pdf"
+    },
+    {
+      "id": "fn-4",
+      "badge": "ADMISSIONS",
+      "title": "Distance Education Courses (CDE) Admission Circular & Prospectus 2025–26",
+      "date": "Jan 2026",
+      "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/01/Website-2026-Admission-Circular.pdf"
+    }
+  ],
+  "leadership": [
+    {
+      "id": "vc",
+      "name": "Prof. V. Nityananda Rao",
+      "role": "Vice-Chancellor",
+      "teluguRole": "ఉపకులపతి",
+      "image": "/images/pstu/vc.jpg",
+      "excerpt": "It is a matter of great pleasure and pride for me to invite you to walk through the great portals of Suravaram Prathapa Reddy Telugu University. It is a special university catering to the cultural and literary heritage of the Telugu people.",
+      "fullMessage": [
+        "Greetings and welcome to the official website of Suravaram Prathapa Reddy Telugu University, a unique institution dedicated to celebrating and advancing the legacy of the Telugu language, literature, and culture.",
+        "This university has been a pioneering force in promoting the richness of Telugu heritage while embracing contemporary academic pursuits. As an institution committed to excellence, we aim to bridge the past and the future through teaching, research, publications, and extension.",
+        "This website is an important milestone in our journey to connect with students, researchers, academicians, and the global Telugu community. It reflects our commitment to transparency, accessibility, and progress in academics.",
+        "As we move forward, we are proud to focus on significant initiatives such as attaining NAAC accreditation and enhancing our academic and research framework. These efforts reflect our vision to uphold the highest standards of higher education.",
+        "I take this opportunity to express my sincere appreciation to our faculty, staff, and students, whose relentless efforts and dedication form the cornerstone of our success. Let us join hands to uphold the legacy of Telugu University and work together to make it a global center of excellence."
+      ]
+    },
+    {
+      "id": "registrar",
+      "name": "Prof. K. Hanumantha Rao",
+      "role": "Registrar",
+      "teluguRole": "రిజిస్ట్రార్",
+      "image": "/images/pstu/academic.jpg",
+      "excerpt": "I take pride in introducing Suravaram Prathapa Reddy Telugu University, a premier institution dedicated to the preservation, promotion, and enrichment of the Telugu language, literature, and culture.",
+      "fullMessage": [
+        "I take pride in introducing Suravaram Prathapa Reddy Telugu University, a premier institution dedicated to the preservation, promotion, and enrichment of the Telugu language, literature, and culture.",
+        "Our university stands as a beacon of academic excellence, fostering a deep connection to the rich heritage of Telugu-speaking communities while embracing the challenges of modern education.",
+        "On this occasion, I also extend my gratitude to our Vice-Chancellor, EC Members, faculty, students, administrative staff, and the entire university community for their unwavering efforts in steering the university toward greater heights."
+      ]
+    }
+  ],
+  "about": {
+    "profile": "Suravaram Prathapa Reddy Telugu University is one of the few language Universities in India. It was established on 2nd December 1985, through an Act of legislation in the assembly of Andhra Pradesh.",
+    "vision": "To preserve, promote, uphold, and upgrade the language, culture, history, literature, and fine & performing arts of the Telugu people — bringing classical disciplines to students from rural, urban, and tribal backgrounds across the state and beyond.",
+    "mission": [
+      "Empower students through basic and advanced studies in art, culture, music, drama, dance, painting, sculpture, architecture, history, language, literature, linguistics, and journalism.",
+      "Function as a high-level research centre in Telugu language, history, culture, literature, and arts.",
+      "Impart training to learners residing within and outside India who study Telugu language, literature, and culture.",
+      "Develop Telugu as a language of modern knowledge and medium of instruction.",
+      "Facilitate national integration through arts, translations, and publication of texts between Telugu and other languages."
+    ]
+  },
+  "importantLinks": [
+    { "label": "pstucet.org (Admissions Portal)", "href": "https://www.pstucet.org/", "tag": "Portal" },
+    { "label": "Faculty Publications – Research Articles", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/07/3.4.4-Research-Articles-Published.pdf", "tag": "PDF" },
+    { "label": "Faculty Publications – Books & Chapters", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/07/3.4.5-Books-and-Chapters-Edited.pdf", "tag": "PDF" },
+    { "label": "Centre for Distance Education (CDE)", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/01/website-2025-26-prospectus-telugu.pdf", "tag": "CDE" },
+    { "label": "Extension Services Division", "href": "https://teluguuniversity.ac.in/extension-services-division/", "tag": "Division" },
+    { "label": "Publications Division", "href": "https://teluguuniversity.ac.in/publications-division/", "tag": "Division" },
+    { "label": "Alumni Network", "href": "https://teluguuniversity.ac.in/alumni/", "tag": "Community" }
+  ],
+  "quickLinks": [
+    { "label": "Regular Online Admissions", "href": "https://www.pstucet.org/home.do", "description": "Apply online via PSTUCET portal" },
+    { "label": "Admission Notification", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/01/Website-2026-Admission-Circular.pdf", "description": "Latest 2025–26 admission circular" },
+    { "label": "Programmes Offered", "href": "#programmes", "description": "Explore 65+ courses across 7 levels" },
+    { "label": "Exam Results", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/12/GMDC-Certificate-Diploma-Courses-Instant-Practical-Results-2025-26.pdf", "description": "GMDC & university exam results" },
+    { "label": "Exams Time-Table", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/06/GMDC-Time-table-2024.pdf", "description": "Schedules & examination dates" }
+  ],
+  "governanceLinks": [
+    { "label": "PSTU Act", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/PSTU-ACT.pdf" },
+    { "label": "PSTU Statutes", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/STATUTES.pdf" },
+    { "label": "Academic Senate", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Academic-Senate.pdf" },
+    { "label": "Deans / Directors / Heads", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Deans-Directors-Heads-etc.-latest.pdf" },
+    { "label": "Schools Information", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Schools-Info.pdf" },
+    { "label": "NAAC 3rd Cycle SSR", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/11/NAAC-3rd-CYCLE.pdf" },
+    { "label": "Choice Based Credit System", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Choice-Based-Credit-System.pdf" },
+    { "label": "Exam Manual", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Exam-manual-2-1-24.pdf" }
+  ],
+  "schedules": {
+    "news": [
+      { "id": "n-1", "title": "SPRTU – Ph.D. Admission Notification (2025–26) – Application Form", "year": "2026", "date": "Feb 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/02/Application-form.pdf" },
+      { "id": "n-2", "title": "SPRTU – Ph.D. Admission Notification (2025–26) – Guidelines", "year": "2026", "date": "Feb 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/02/SPRTU-Ph.D.-Guidelines.pdf" },
+      { "id": "n-3", "title": "GMDC Results for All Colleges – 2025", "year": "2025", "date": "Oct 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/10/GMDC-RESULTS-FOR-ALL-COLLEGES-2025.pdf" },
+      { "id": "n-4", "title": "Spot Admissions Details of 2025–26", "year": "2025", "date": "Sep 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/09/cac-2025-spot-admission-circular.pdf" },
+      { "id": "n-5", "title": "Provisionally Selected List of Candidates – UG/PG Admissions 2025–26", "year": "2025", "date": "Aug 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/08/cac-2025-26-results.pdf" },
+      { "id": "n-6", "title": "Regular Courses Online Admissions – Apply Here", "year": "2025", "date": "May 2025", "type": "Link", "href": "https://www.pstucet.org/home.do" },
+      { "id": "n-7", "title": "Regular Courses Prospectus – 2025–26", "year": "2025", "date": "May 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/05/Calendar-2025-26-Prospectus-Online.pdf" },
+      { "id": "n-8", "title": "2025–26 Year Financial Assistance to Writers (Book Grant)", "year": "2025", "date": "May 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/05/2025-26-book-grant-final-application.pdf" },
+      { "id": "n-9", "title": "Backlogs Exam Fee Circular – 2025", "year": "2025", "date": "Mar 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/03/Backlogs-Exam-Fee.doc-2025.pdf" },
+      { "id": "n-10", "title": "CDE Prospectus – 2024–25", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Prospectus-2024-25.pdf" },
+      { "id": "n-11", "title": "GMDC Notification – 2025", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/GMDC-Notification-2025.pdf" },
+      { "id": "n-12", "title": "Music College Application – 2025", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Music-college-application-2025.pdf" },
+      { "id": "n-13", "title": "NAAC Self Study Report – 3rd Cycle", "year": "2024", "date": "Nov 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/11/NAAC-3rd-CYCLE.pdf" },
+      { "id": "n-14", "title": "GMDC Diploma Results – 2024", "year": "2024", "date": "Oct 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/10/GMDC-Diploma-2024.pdf" },
+      { "id": "n-15", "title": "GMDC Certificate Results – 2024", "year": "2024", "date": "Oct 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/10/GMDC-Certificate-2024.pdf" },
+      { "id": "n-16", "title": "PSTU Results & Counseling Dates – 2024–25", "year": "2024", "date": "Oct 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/10/PSTU-cac-2024-councelling-ALL.pdf" },
+      { "id": "n-17", "title": "IQAC Meeting Proceedings – 21.11.2023", "year": "2024", "date": "Apr 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/04/IQAC-Meeting-Proceedings-21.11.2023.pdf" },
+      { "id": "n-18", "title": "AQAR Report – 2022–23", "year": "2024", "date": "Feb 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/02/AQAR-2022-23.pdf" }
+    ],
+    "notifications": [
+      { "id": "nt-1", "title": "తెలుగు విశ్వవిద్యాలయం సాహితీ పురస్కారం Application Form 2026 & 2027", "year": "2026", "date": "Dec 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/12/award-application-form.pdf" },
+      { "id": "nt-2", "title": "Govt. Music & Dance Colleges Certificate and Diploma Instant Practical Exams Results 2025–26", "year": "2026", "date": "Dec 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/12/GMDC-Certificate-Diploma-Courses-Instant-Practical-Results-2025-26.pdf" },
+      { "id": "nt-3", "title": "Distance Education Courses Admission Prospectus 2025–26", "year": "2026", "date": "Jan 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/01/website-2025-26-prospectus-telugu.pdf" },
+      { "id": "nt-4", "title": "GMDC Exams Time-Table – 2024", "year": "2024", "date": "Jun 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/06/GMDC-Time-table-2024.pdf" },
+      { "id": "nt-5", "title": "Academic Calendar – 2024–25", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Academic-Calander-2024-25.pdf" },
+      { "id": "nt-6", "title": "Academic Calendar – 2023–24", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Academic-Calander-2023-24.pdf" },
+      { "id": "nt-7", "title": "Regular Courses Prospectus – 2023–24", "year": "2023", "date": "Jun 2023", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2023/06/Regular-Courses-Prospectus-2023-24.pdf" },
+      { "id": "nt-8", "title": "Admissions Notification – 2023–24", "year": "2023", "date": "May 2023", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2023/05/Admission-Notification-2023-24.pdf" },
+      { "id": "nt-9", "title": "Design Summer Short-Term Courses – 2023", "year": "2023", "date": "May 2023", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2023/05/Design-ShortTerm-Summer-Course-2023.pdf" },
+      { "id": "nt-10", "title": "Music Colleges Exams Notification – 2023", "year": "2023", "date": "Mar 2023", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2023/03/MusicCollegesExamNotification2023.pdf" }
+    ],
+    "circular": [
+      { "id": "c-1", "title": "Distance Education Courses Admission Circular 2025–26", "year": "2026", "date": "Jan 2026", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2026/01/Website-2026-Admission-Circular.pdf" },
+      { "id": "c-2", "title": "CDE – 2024 Admissions Extended Circular (April 30th)", "year": "2024", "date": "Apr 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/04/April-30th-CDE-2024-Admissions-Extended-Circular.pdf" },
+      { "id": "c-3", "title": "CDE – 2024 Admissions Date Extended Circular", "year": "2024", "date": "Apr 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/04/CDE-2024-Admissions-Extended-Circular.pdf" },
+      { "id": "c-4", "title": "Centre for Distance Education Admissions – 2024 Circular", "year": "2024", "date": "Feb 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/02/2024-Admission-Circular-1.pdf" },
+      { "id": "c-5", "title": "Circular for Govt. Music & Dance College Revaluation Date Extended", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/revaluation-circular.pdf" },
+      { "id": "c-6", "title": "Centre for Distance Education 2023–24 Admission Circular", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/2024-Admission-Circular.pdf" },
+      { "id": "c-7", "title": "Circular for Revaluation – 2024", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/circular-for-revaluation.pdf" },
+      { "id": "c-8", "title": "CDE – Backlog Exam Fee Circular 2023", "year": "2023", "date": "Mar 2023", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2023/03/CDE-BacklogsExamFeeCircular-2023.pdf" }
+    ],
+    "downloads": [
+      { "id": "d-1", "title": "2025–26 Book Grant Final Application Form", "year": "2025", "date": "May 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/05/2025-26-book-grant-final-application.pdf" },
+      { "id": "d-2", "title": "2024–25 Book Grant Application Form", "year": "2024", "date": "Apr 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/04/2024-25-book-grant-application.pdf" },
+      { "id": "d-3", "title": "Proforma for Govt. Music & Dance College Revaluation", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/revaluation-proforma-2023-24.pdf" },
+      { "id": "d-4", "title": "Music Colleges Notification & Application – 2024", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/Music-colleges-NotificationApplication-1.pdf" },
+      { "id": "d-5", "title": "16th Convocation Application Form – 2024", "year": "2024", "date": "Jan 2024", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2024/01/16th-convocation-application-2024.pdf" },
+      { "id": "d-6", "title": "Syllabus (Official University Compilation)", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Syllubus.pdf" },
+      { "id": "d-7", "title": "M.Phil / Ph.D. Scholars List (up to 2024)", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/PHD-MPhil-student-list-upto-2024.pdf" },
+      { "id": "d-8", "title": "Music & Dance Colleges Directory", "year": "2025", "date": "Jan 2025", "type": "PDF", "href": "https://teluguuniversity.ac.in/wp-content/uploads/2025/01/Music-Dance-Colleges-Addresses.pdf" }
+    ]
+  },
+  "campuses": [
+    {
+      "id": "hyderabad",
+      "name": "Hyderabad",
+      "peetham": "Lalithakala Kshetram",
+      "telugu": "లలితకళా క్షేత్రం · హైదరాబాద్ (బాచుపల్లి)",
+      "image": "/images/pstu/bachupally.jpg",
+      "location": "Sai Nagar Road, Bachupally, Medchal-Malkajgiri Dist., Hyderabad – 500118",
+      "summary": "The main university campus housing the School of Fine Arts (SFA), School of Language Development (SLD), School of Social and Other Sciences (SSOS), administrative headquarters, and central library.",
+      "highlights": ["Main Administrative Seat", "3 Schools & 12+ Departments", "B.Des, M.Des, MFA, MPA & Ph.D."]
+    },
+    {
+      "id": "warangal",
+      "name": "Warangal",
+      "peetham": "Potana – Janapada Vignaana Peetham",
+      "telugu": "పోతన జానపద విజ్ఞాన పీఠం · వరంగల్",
+      "image": "/images/pstu/warangal.jpg",
+      "location": "Warangal, Telangana",
+      "summary": "Dedicated to the School of Folklore and Triballore (SFT), preserving folk songs, tribal oral traditions, Perini dance awareness, and fine arts painting.",
+      "highlights": ["School of Folklore & Triballore", "M.A. Folk & Tribal Studies", "Perini Kalapravesika & B.F.A. Painting"]
+    },
+    {
+      "id": "rajahmundry",
+      "name": "Rajahmundry",
+      "peetham": "Nannaya – Saahitya Peetham",
+      "telugu": "నన్నయ సాహిత్య పీఠం · రాజమండ్రి",
+      "image": "/images/pstu/rajahmundry.jpg",
+      "location": "Rajahmundry, Andhra Pradesh",
+      "summary": "Named after Adikavi Nannaya, this campus hosts the School of Literature Studies (SLS), advancing classical poetry, literary criticism, and Telugu studies.",
+      "highlights": ["School of Literature Studies", "M.A. Telugu (Rajahmundry)", "Classical Poetry Research"]
+    },
+    {
+      "id": "srisailam",
+      "name": "Srisailam",
+      "peetham": "Palkuriki Somanatha Peetham",
+      "telugu": "పాల్కురికి సోమనాథ పీఠం · శ్రీశైలం",
+      "image": "/images/pstu/srisailam.jpg",
+      "location": "Srisailam, Nallamala Region",
+      "summary": "Home to the School of History, Culture and Archaeology (SHCA), focusing on epigraphy, temple architecture, historical studies, and regional heritage.",
+      "highlights": ["School of History, Culture & Archaeology", "M.A. History, Culture & Archaeology", "Epigraphy & Heritage Fieldwork"]
+    },
+    {
+      "id": "kuchipudi",
+      "name": "Kuchipudi",
+      "peetham": "Siddendra Kala Peetham",
+      "telugu": "సిద్ధేంద్ర కళాపీఠం · కూచిపూడి",
+      "image": "/images/pstu/kuchipudi.jpg",
+      "location": "Kuchipudi Village, Krishna District",
+      "summary": "The historic cradle of Kuchipudi classical dance, offering rigorous guru-shishya training in Kuchipudi Nrityam, Yakshaganam, Satwikabhinayam, Annamayya Padanrityam, and Carnatic music.",
+      "highlights": ["M.P.A. Kuchipudi Dance", "Yakshaganam & Satwikabhinayam", "PG Diploma, Diploma & Certificates"]
+    }
+  ],
+  "schools": [
+    { "code": "SFA", "name": "School of Fine Arts", "campus": "Hyderabad", "departments": ["Dance", "Music", "Theatre", "Folk Arts", "Sculpture & Painting", "Telugu", "Culture & Tourism", "Design"] },
+    { "code": "SLD", "name": "School of Language Development", "campus": "Hyderabad", "departments": ["Linguistics", "Lexicography", "Translation Studies"] },
+    { "code": "SSOS", "name": "School of Social and Other Sciences", "campus": "Hyderabad", "departments": ["Journalism & Mass Communication", "Jyothisham", "Yoga", "Library Science"] },
+    { "code": "SFT", "name": "School of Folklore and Triballore", "campus": "Warangal", "departments": ["Folklore & Tribal Studies", "Painting", "Perini Kalapravesika"] },
+    { "code": "SLS", "name": "School of Literature Studies", "campus": "Rajahmundry", "departments": ["Classical Telugu Literature", "Modern Telugu Studies"] },
+    { "code": "SHCA", "name": "School of History, Culture and Archaeology", "campus": "Srisailam", "departments": ["History", "Archaeology & Epigraphy", "Regional Culture"] }
+  ],
+  "programmes": [
+    { "name": "Ph.D. in Linguistics", "level": "Ph.D.", "campus": "Hyderabad", "school": "SLD" },
+    { "name": "Ph.D. in Journalism", "level": "Ph.D.", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "Ph.D. in Music", "level": "Ph.D.", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Ph.D. in Dance", "level": "Ph.D.", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Ph.D. in Theatre Arts", "level": "Ph.D.", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Ph.D. in Folk Arts", "level": "Ph.D.", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Ph.D. in History, Culture & Archaeology", "level": "Ph.D.", "campus": "Srisailam", "school": "SHCA" },
+    { "name": "Ph.D. in Folklore & Tribal Lore", "level": "Ph.D.", "campus": "Warangal", "school": "SFT" },
+
+    { "name": "M.A. Applied Linguistics", "level": "Post Graduation", "campus": "Hyderabad", "school": "SLD" },
+    { "name": "M.A. Journalism & Mass Communication", "level": "Post Graduation", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "M.F.A. (Sculpture, Painting & Print Making)", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.A. Carnatic Music (Vocal, Mridangam, Veena, Violin)", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.P.A. Dance (Kuchipudi / Andhranatyam)", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.P.A. Theatre Arts", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.P.A. Folk Arts", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.A. Telugu (Hyderabad Campus)", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.A. History, Culture & Tourism", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.A. Jyothisham", "level": "Post Graduation", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "M.Design – Interior Design", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.Design – Business Design Management", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.Design – Fashion & Textile Design", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.Design – Film Design", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.Design – User Interface & User Experience Design", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.Design – Industrial Design", "level": "Post Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "M.A. Telugu (Rajahmundry Campus)", "level": "Post Graduation", "campus": "Rajahmundry", "school": "SLS" },
+    { "name": "M.A. History, Culture & Archaeology", "level": "Post Graduation", "campus": "Srisailam", "school": "SHCA" },
+    { "name": "M.A. Folk and Tribal Studies", "level": "Post Graduation", "campus": "Warangal", "school": "SFT" },
+    { "name": "M.P.A. Kuchipudi Dance", "level": "Post Graduation", "campus": "Kuchipudi", "school": "SFA" },
+
+    { "name": "B.Li.Sc. (Library & Information Science)", "level": "Under Graduation", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "B.F.A. (Fine Arts)", "level": "Under Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Bachelor of Design in Product", "level": "Under Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Bachelor of Design in Visual Communication", "level": "Under Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Bachelor of Design in Interior Design", "level": "Under Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Bachelor of Fashion & Textile Design", "level": "Under Graduation", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "B.F.A. Painting", "level": "Under Graduation", "campus": "Warangal", "school": "SFT" },
+
+    { "name": "PG Diploma in Jyothirvasthu", "level": "PG Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "PG Diploma in Jyothirvaidyam", "level": "PG Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "PG Diploma in Muhurtha Vignanam", "level": "PG Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "PG Diploma in Yoga", "level": "PG Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "PG Diploma in Dictionary Making", "level": "PG Diploma", "campus": "Hyderabad", "school": "SLD" },
+    { "name": "PG Diploma in Telugu Language Teaching", "level": "PG Diploma", "campus": "Hyderabad", "school": "SLD" },
+    { "name": "PG Diploma in Andhranatyam Gollakalapam", "level": "PG Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "PG Diploma in Kuchipudi Yakshaganam Prahlada", "level": "PG Diploma", "campus": "Kuchipudi", "school": "SFA" },
+    { "name": "PG Diploma in Film Direction (Self Supporting)", "level": "PG Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "PG Diploma in Annamayya Padanrityam", "level": "PG Diploma", "campus": "Kuchipudi", "school": "SFA" },
+
+    { "name": "Diploma in Jyothisham", "level": "Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "Diploma in Yoga", "level": "Diploma", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "Diploma in Light Music", "level": "Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Diploma in Padyanatakam", "level": "Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Diploma in Mimicry", "level": "Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Diploma in Magic (Self Supporting)", "level": "Diploma", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Diploma in Kuchipudi Nrityam", "level": "Diploma", "campus": "Kuchipudi", "school": "SFA" },
+    { "name": "Diploma in Satwikabhinayam", "level": "Diploma", "campus": "Kuchipudi", "school": "SFA" },
+    { "name": "Diploma in Yakshaganam", "level": "Diploma", "campus": "Kuchipudi", "school": "SFA" },
+
+    { "name": "Certificate in Jyothisham", "level": "Certificate", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "Certificate in Yoga", "level": "Certificate", "campus": "Hyderabad", "school": "SSOS" },
+    { "name": "Certificate in Animation & VFX", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certification in Stitching & Tailoring", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certification in UI/UX Design", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certificate in Photography & Video", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certificate in Interior Design & Decoration", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certificate in Drawing, Painting, Sculpture & Modelling", "level": "Certificate", "campus": "Hyderabad", "school": "SFA" },
+    { "name": "Certificate in Kuchipudi Nrityam", "level": "Certificate", "campus": "Kuchipudi", "school": "SFA" },
+    { "name": "Certificate in Carnatic Music (Vocal/Mridangam/Violin)", "level": "Certificate", "campus": "Kuchipudi", "school": "SFA" },
+
+    { "name": "Perini Kalapravesika", "level": "Kalapravesika", "campus": "Warangal", "school": "SFT" },
+    { "name": "Kalapravesika Kuchipudi Nrityam", "level": "Kalapravesika", "campus": "Kuchipudi", "school": "SFA" }
+  ],
+  "gallery": [
+    { "id": "g-1", "src": "/images/pstu/sports-win.jpg", "title": "Inter-University Volleyball Tournament Winners", "category": "Sports" },
+    { "id": "g-2", "src": "/images/pstu/sports-final.jpg", "title": "Inter-University Volleyball Final Match", "category": "Sports" },
+    { "id": "g-3", "src": "/images/pstu/republic-day.jpg", "title": "PSTU Republic Day Celebrations", "category": "Events" },
+    { "id": "g-4", "src": "/images/pstu/event-1.jpg", "title": "University Cultural & Academic Gathering", "category": "Events" },
+    { "id": "g-5", "src": "/images/pstu/event-2.jpg", "title": "Campus Seminar & Felicitation", "category": "Events" },
+    { "id": "g-6", "src": "/images/pstu/event-3.jpg", "title": "Students & Faculty Convocation Moment", "category": "Events" },
+    { "id": "g-7", "src": "/images/pstu/bachupally.jpg", "title": "Bachupally Main Campus, Hyderabad", "category": "Campuses" },
+    { "id": "g-8", "src": "/images/pstu/kuchipudi.jpg", "title": "Siddendra Kala Peetham, Kuchipudi", "category": "Campuses" },
+    { "id": "g-9", "src": "/images/pstu/warangal.jpg", "title": "Potana Janapada Vignaana Peetham, Warangal", "category": "Campuses" },
+    { "id": "g-10", "src": "/images/pstu/rajahmundry.jpg", "title": "Nannaya Saahitya Peetham, Rajahmundry", "category": "Campuses" },
+    { "id": "g-11", "src": "/images/pstu/srisailam.jpg", "title": "Palkuriki Somanatha Peetham, Srisailam", "category": "Campuses" },
+    { "id": "g-12", "src": "/images/pstu/b3.jpg", "title": "Heritage Architecture & Fine Arts", "category": "Campuses" }
+  ],
+  "banners": {
+    "cde": "/images/pstu/cde.jpg",
+    "antiRagging": "/images/pstu/anti-ragging.jpg"
+  }
+}

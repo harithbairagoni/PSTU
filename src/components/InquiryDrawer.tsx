@@ -64,7 +64,7 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.2 }}
-          className="fixed inset-0 z-50 flex justify-end bg-[#16100D]/55 backdrop-blur-[2px]"
+          className="fixed inset-0 z-50 flex justify-end bg-[#120D0B]/65 backdrop-blur-[2px]"
           onMouseDown={(e) => {
             if (e.target === e.currentTarget) onClose();
           }}
@@ -77,36 +77,36 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
             animate={{ x: 0 }}
             exit={{ x: '100%' }}
             transition={{ duration: 0.34, ease: [0.32, 0.72, 0, 1] }}
-            className="w-full max-w-md h-full bg-[#FAF8F4] border-l border-[var(--border-subtle)] shadow-2xl flex flex-col"
+            className="w-full max-w-md h-full bg-[var(--bg-canvas)] border-l border-[var(--border-subtle)] shadow-2xl flex flex-col"
           >
-            <div className="flex items-center justify-between px-6 h-16 border-b border-[var(--border-subtle)] shrink-0">
-              <div>
-                <h3 className="font-serif-display text-xl font-medium text-[#1C1814]">
+            <div className="flex items-center justify-between px-5 sm:px-6 h-16 border-b border-[var(--border-subtle)] shrink-0">
+              <div className="min-w-0">
+                <h3 className="font-serif-display text-xl font-medium text-[var(--ink-primary)] truncate">
                   Contact University Office
                 </h3>
-                <p className="text-xs text-[#7A6F64]">Registrar Peshi: 040-23059832</p>
+                <p className="text-xs text-[var(--ink-muted)]">Registrar Peshi: 040-23059832</p>
               </div>
               <button
                 type="button"
                 onClick={onClose}
                 aria-label="Close contact drawer"
-                className="w-9 h-9 rounded-full hover:bg-[#EAE3D7] flex items-center justify-center btn-press cursor-pointer"
+                className="w-9 h-9 rounded-full hover:bg-[var(--bg-chip)] text-[var(--ink-primary)] flex items-center justify-center btn-press cursor-pointer shrink-0"
               >
                 <X className="w-4.5 h-4.5" />
               </button>
             </div>
 
-            <div className="flex-1 overflow-y-auto p-6">
+            <div className="flex-1 overflow-y-auto p-5 sm:p-6">
               {receipt ? (
                 <div className="py-10 text-center space-y-4">
-                  <div className="w-12 h-12 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center mx-auto">
+                  <div className="w-12 h-12 rounded-full bg-emerald-500/15 text-emerald-500 flex items-center justify-center mx-auto">
                     <CheckCircle2 className="w-6 h-6" />
                   </div>
-                  <h4 className="font-serif-display text-2xl font-medium text-[#1C1814]">
+                  <h4 className="font-serif-display text-2xl font-medium text-[var(--ink-primary)]">
                     Inquiry Submitted
                   </h4>
-                  <p className="text-sm text-[#5E544B]">{receipt.message}</p>
-                  <p className="text-xs font-mono text-[#7A6F64] bg-[#F2EDE4] inline-block px-3 py-1 rounded-full">
+                  <p className="text-sm text-[var(--ink-secondary)]">{receipt.message}</p>
+                  <p className="text-xs font-mono text-[var(--ink-muted)] bg-[var(--bg-chip)] inline-block px-3 py-1 rounded-full">
                     Reference: {receipt.id}
                   </p>
                   <div className="pt-4">
@@ -116,7 +116,7 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                         setReceipt(null);
                         onClose();
                       }}
-                      className="px-5 py-2.5 rounded-lg bg-[#6E1B22] text-white text-sm font-medium btn-press cursor-pointer"
+                      className="px-5 py-2.5 rounded-lg bg-[var(--brand-maroon)] text-white text-sm font-medium btn-press cursor-pointer"
                     >
                       Done
                     </button>
@@ -125,7 +125,10 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4" noValidate>
                   <div>
-                    <label htmlFor="inq-name" className="block text-xs font-semibold uppercase tracking-wide text-[#5E544B] mb-1.5">
+                    <label
+                      htmlFor="inq-name"
+                      className="block text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)] mb-1.5"
+                    >
                       Full Name
                     </label>
                     <input
@@ -134,11 +137,14 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                       value={name}
                       onChange={(e) => setName(e.target.value)}
                       placeholder="e.g., Ramesh Reddy"
-                      className="w-full h-11 px-3.5 rounded-xl bg-white border border-[var(--border-subtle)] text-sm focus:outline-none focus:border-[#6E1B22]/60"
+                      className="w-full h-11 px-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none focus:border-[var(--brand-gold)]"
                     />
                   </div>
                   <div>
-                    <label htmlFor="inq-email" className="block text-xs font-semibold uppercase tracking-wide text-[#5E544B] mb-1.5">
+                    <label
+                      htmlFor="inq-email"
+                      className="block text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)] mb-1.5"
+                    >
                       Email Address
                     </label>
                     <input
@@ -147,18 +153,21 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="you@example.com"
-                      className="w-full h-11 px-3.5 rounded-xl bg-white border border-[var(--border-subtle)] text-sm focus:outline-none focus:border-[#6E1B22]/60"
+                      className="w-full h-11 px-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none focus:border-[var(--brand-gold)]"
                     />
                   </div>
                   <div>
-                    <label htmlFor="inq-dept" className="block text-xs font-semibold uppercase tracking-wide text-[#5E544B] mb-1.5">
+                    <label
+                      htmlFor="inq-dept"
+                      className="block text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)] mb-1.5"
+                    >
                       Department / Office
                     </label>
                     <select
                       id="inq-dept"
                       value={department}
                       onChange={(e) => setDepartment(e.target.value)}
-                      className="w-full h-11 px-3.5 rounded-xl bg-white border border-[var(--border-subtle)] text-sm focus:outline-none focus:border-[#6E1B22]/60"
+                      className="w-full h-11 px-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-sm text-[var(--ink-primary)] focus:outline-none focus:border-[var(--brand-gold)]"
                     >
                       {DEPARTMENTS.map((d) => (
                         <option key={d} value={d}>
@@ -168,7 +177,10 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                     </select>
                   </div>
                   <div>
-                    <label htmlFor="inq-msg" className="block text-xs font-semibold uppercase tracking-wide text-[#5E544B] mb-1.5">
+                    <label
+                      htmlFor="inq-msg"
+                      className="block text-xs font-semibold uppercase tracking-wide text-[var(--ink-secondary)] mb-1.5"
+                    >
                       Message
                     </label>
                     <textarea
@@ -177,12 +189,12 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
                       placeholder="Ask about admissions, eligibility, examinations, or programmes..."
-                      className="w-full p-3.5 rounded-xl bg-white border border-[var(--border-subtle)] text-sm focus:outline-none focus:border-[#6E1B22]/60 resize-none"
+                      className="w-full p-3.5 rounded-xl bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:outline-none focus:border-[var(--brand-gold)] resize-none"
                     />
                   </div>
 
                   {error && (
-                    <p className="text-xs font-medium text-[#9F1D20] bg-[#9F1D20]/8 px-3 py-2 rounded-lg">
+                    <p className="text-xs font-medium text-red-400 bg-red-500/10 px-3 py-2 rounded-lg">
                       {error}
                     </p>
                   )}
@@ -190,7 +202,7 @@ export default function InquiryDrawer({ open, onClose }: InquiryDrawerProps) {
                   <button
                     type="submit"
                     disabled={submitting}
-                    className="w-full h-11 rounded-xl bg-[#6E1B22] hover:bg-[#56141A] disabled:opacity-60 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 btn-press cursor-pointer"
+                    className="w-full h-11 rounded-xl bg-[var(--brand-maroon)] hover:bg-[var(--brand-maroon-hover)] disabled:opacity-60 text-white text-sm font-semibold inline-flex items-center justify-center gap-2 btn-press cursor-pointer"
                   >
                     <Send className="w-4 h-4" />
                     {submitting ? 'Sending…' : 'Send Inquiry'}

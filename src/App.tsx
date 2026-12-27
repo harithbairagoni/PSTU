@@ -25,7 +25,6 @@ import type { Campus, Leader, OverviewPayload } from './types';
 export default function App() {
   const [overview, setOverview] = useState<OverviewPayload | null>(null);
   const [campuses, setCampuses] = useState<Campus[]>([]);
-  const [activeLeaderId, setActiveLeaderId] = useState<'vc' | 'registrar'>('vc');
   const [modalLeader, setModalLeader] = useState<Leader | null>(null);
   const [searchOpen, setSearchOpen] = useState(false);
   const [inquiryOpen, setInquiryOpen] = useState(false);
@@ -37,7 +36,6 @@ export default function App() {
     });
   }, []);
 
-  // Global Cmd/Ctrl+K shortcut — instant open, zero animation
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
@@ -51,21 +49,29 @@ export default function App() {
 
   if (!overview) {
     return (
-      <div className="min-h-screen bg-[#FAF8F4] flex items-center justify-center">
+      <div className="min-h-screen bg-[var(--bg-canvas)] flex items-center justify-center">
         <div className="text-center space-y-2">
-          <div className="w-8 h-8 rounded-full border-2 border-[#6E1B22]/25 border-t-[#6E1B22] animate-spin mx-auto" />
-          <p className="text-xs font-medium text-[#7A6F64]">Loading PSTU portal…</p>
+          <div className="w-8 h-8 rounded-full border-2 border-[var(--border-strong)] border-t-[var(--brand-gold)] animate-spin mx-auto" />
+          <p className="text-xs font-medium text-[var(--ink-muted)]">Loading PSTU portal…</p>
         </div>
       </div>
     );
   }
 
-  const { university, heroSlides, flashNews, leadership, about, importantLinks, quickLinks, governanceLinks, banners } =
-    overview;
-  const activeLeader = leadership.find((l) => l.id === activeLeaderId) ?? leadership[0];
+  const {
+    university,
+    heroSlides,
+    flashNews,
+    leadership,
+    about,
+    importantLinks,
+    quickLinks,
+    governanceLinks,
+    banners,
+  } = overview;
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8F4] text-[#1C1814] overflow-x-clip">
+    <div className="min-h-screen flex flex-col bg-[var(--bg-canvas)] text-[var(--ink-primary)] overflow-x-clip">
       <ScrollProgressBar />
       <Navbar
         university={university}
@@ -78,15 +84,15 @@ export default function App() {
         {/* 1. Hero Showcase */}
         <HeroCarousel slides={heroSlides} university={university} />
 
-        {/* 2. Flash News Live Marquee (matching official flow) */}
-        <div className="bg-[#6E1B22] text-white border-b border-[#56141A]">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-4 h-11">
-            <span className="inline-flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-[#F4D38B] shrink-0">
+        {/* 2. Flash News Live Marquee */}
+        <div className="bg-[var(--brand-maroon)] text-white border-b border-black/15">
+          <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 flex items-center gap-3 sm:gap-4 h-11">
+            <span className="inline-flex items-center gap-2 text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#F4D38B] shrink-0">
               <span className="w-1.5 h-1.5 rounded-full bg-[#E3B860] animate-pulse" />
               Flash News
             </span>
-            <span className="w-px h-4 bg-white/20 shrink-0" />
-            <div className="ticker-wrap flex-1 overflow-hidden">
+            <span className="w-px h-4 bg-white/25 shrink-0" />
+            <div className="ticker-wrap flex-1 overflow-hidden min-w-0">
               <div className="ticker-track items-center gap-8 text-xs sm:text-[13px]">
                 {[...flashNews, ...flashNews].map((item, i) => (
                   <a
@@ -94,14 +100,14 @@ export default function App() {
                     href={item.href}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-2 text-white/90 hover:text-white whitespace-nowrap transition-colors"
+                    className="inline-flex items-center gap-2 text-white/95 hover:text-white whitespace-nowrap transition-colors"
                   >
-                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#E3B860]/22 text-[#F4D38B]">
+                    <span className="text-[10px] font-bold px-1.5 py-0.5 rounded bg-[#E3B860]/25 text-[#F4D38B]">
                       {item.badge}
                     </span>
                     <span>{item.title}</span>
-                    <span className="text-white/45">·</span>
-                    <span className="text-white/65">{item.date}</span>
+                    <span className="text-white/50">·</span>
+                    <span className="text-white/75">{item.date}</span>
                   </a>
                 ))}
               </div>
@@ -109,109 +115,100 @@ export default function App() {
           </div>
         </div>
 
-        {/* 3. Vice-Chancellor Desk + Important Links (matching official site split) */}
-        <section id="vc-desk" className="py-14 sm:py-24 bg-[#FAF8F4]">
+        {/* 3. Leadership (BOTH Vice-Chancellor & Registrar with official portraits) + Important Links */}
+        <section id="vc-desk" className="py-14 sm:py-24 bg-[var(--bg-canvas)]">
           <RevealBlock className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-              {/* VC / Registrar Desk Card */}
-              <div className="lg:col-span-8 bg-white rounded-2xl border border-[var(--border-subtle)] p-6 sm:p-8 shadow-[0_14px_34px_-22px_rgba(28,24,20,0.14)]">
-                <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#6E1B22]">
-                      University Leadership
-                    </p>
-                    <h2 className="font-serif-display text-2xl sm:text-3xl font-medium text-[#1C1814] mt-1 tracking-[-0.02em]">
-                      Desk of the {activeLeader.role}
-                    </h2>
-                  </div>
-
-                  <div className="flex items-center gap-1 bg-[#F4EFE7] p-1 rounded-xl">
-                    {leadership.map((l) => (
-                      <button
-                        key={l.id}
-                        type="button"
-                        onClick={() => setActiveLeaderId(l.id as 'vc' | 'registrar')}
-                        className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors btn-press cursor-pointer ${
-                          activeLeaderId === l.id
-                            ? 'bg-white text-[#6E1B22] shadow-sm'
-                            : 'text-[#5E544B] hover:text-[#1C1814]'
-                        }`}
-                      >
-                        {l.role}
-                      </button>
-                    ))}
-                  </div>
+              {/* Leadership Column */}
+              <div className="lg:col-span-8 space-y-6">
+                <div>
+                  <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--brand-text)]">
+                    University Leadership
+                  </p>
+                  <h2 className="font-serif-display text-2xl sm:text-3xl font-medium text-[var(--ink-primary)] mt-1 tracking-[-0.02em]">
+                    Vice-Chancellor &amp; Registrar Desks
+                  </h2>
                 </div>
 
-                <div className="flex flex-col sm:flex-row gap-6 items-start">
-                  <div className="w-40 sm:w-48 aspect-[4/5] rounded-xl overflow-hidden bg-[#EAE3D7] shrink-0 border border-[var(--border-subtle)]">
-                    <img
-                      key={activeLeader.id}
-                      src={activeLeader.image}
-                      alt={activeLeader.name}
-                      className="w-full h-full object-cover object-top"
-                    />
-                  </div>
-                  <div className="flex-1 min-w-0">
-                    <h3 className="font-serif-display text-2xl font-medium text-[#1C1814]">
-                      {activeLeader.name}
-                    </h3>
-                    <p className="text-xs font-medium text-[#6E1B22] mt-0.5">
-                      {activeLeader.role} ·{' '}
-                      <span className="font-telugu">{activeLeader.teluguRole}</span>
-                    </p>
+                {/* Both official leaders visible simultaneously */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+                  {leadership.map((leader) => (
+                    <article
+                      key={leader.id}
+                      className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-5 sm:p-6 shadow-[0_14px_34px_-22px_rgba(0,0,0,0.2)] flex flex-col justify-between gap-4 card-lift"
+                    >
+                      <div className="space-y-4">
+                        <div className="flex items-center gap-4">
+                          <div className="w-20 h-20 sm:w-22 sm:h-22 rounded-full overflow-hidden bg-[var(--bg-chip)] ring-2 ring-[var(--brand-gold)]/45 shrink-0">
+                            <img
+                              src={leader.image}
+                              alt={`${leader.name}, ${leader.role}`}
+                              className="w-full h-full object-cover object-top"
+                            />
+                          </div>
+                          <div className="min-w-0">
+                            <h3 className="font-serif-display text-xl font-medium text-[var(--ink-primary)] leading-snug break-words">
+                              {leader.name}
+                            </h3>
+                            <p className="text-xs font-semibold text-[var(--brand-text)] mt-0.5">
+                              {leader.role}
+                            </p>
+                            <p className="font-telugu text-xs text-[var(--ink-muted)] mt-0.5">
+                              {leader.teluguRole}
+                            </p>
+                          </div>
+                        </div>
 
-                    <blockquote className="mt-4 text-sm sm:text-[15px] leading-relaxed text-[#3E362F] border-l-2 border-[#B4842E] pl-4">
-                      &ldquo;{activeLeader.excerpt}&rdquo;
-                    </blockquote>
+                        <blockquote className="text-sm leading-relaxed text-[var(--ink-secondary)] border-l-2 border-[var(--brand-gold)] pl-3.5">
+                          &ldquo;{leader.excerpt}&rdquo;
+                        </blockquote>
+                      </div>
 
-                    <div className="mt-5 flex flex-wrap items-center gap-3">
-                      <button
-                        type="button"
-                        onClick={() => setModalLeader(activeLeader)}
-                        className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg bg-[#6E1B22] hover:bg-[#56141A] text-white text-xs sm:text-sm font-semibold btn-press cursor-pointer"
-                      >
-                        Read Full Message
-                        <ArrowRight className="w-3.5 h-3.5" />
-                      </button>
-                      <span className="text-xs text-[#7A6F64]">
-                        Established {university.established}
-                      </span>
-                    </div>
-                  </div>
+                      <div className="pt-2 flex items-center justify-between gap-2">
+                        <button
+                          type="button"
+                          onClick={() => setModalLeader(leader)}
+                          className="inline-flex items-center gap-1.5 px-3.5 py-2 min-h-[38px] rounded-lg bg-[var(--brand-maroon)] hover:bg-[var(--brand-maroon-hover)] text-white text-xs font-semibold btn-press cursor-pointer"
+                        >
+                          Read Full Message
+                          <ArrowRight className="w-3.5 h-3.5" />
+                        </button>
+                      </div>
+                    </article>
+                  ))}
                 </div>
 
-                {/* Concise Vision & Mission summary directly beneath */}
-                <div className="mt-8 pt-6 border-t border-[var(--border-subtle)] grid grid-cols-1 md:grid-cols-2 gap-6">
+                {/* Concise Profile & Vision card */}
+                <div className="bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-5 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[#B4842E]">
-                      University Profile
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--brand-gold-text)]">
+                      University Profile · Est. {university.established}
                     </p>
-                    <p className="text-sm text-[#4E463E] leading-relaxed mt-1.5">
+                    <p className="text-sm text-[var(--ink-secondary)] leading-relaxed mt-1.5">
                       {about.profile}
                     </p>
                   </div>
                   <div>
-                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[#B4842E]">
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--brand-gold-text)]">
                       Our Vision
                     </p>
-                    <p className="text-sm text-[#4E463E] leading-relaxed mt-1.5">
+                    <p className="text-sm text-[var(--ink-secondary)] leading-relaxed mt-1.5">
                       {about.vision}
                     </p>
                   </div>
                 </div>
               </div>
 
-              {/* Important Links Sidebar (matching official layout) */}
-              <aside className="lg:col-span-4 bg-white rounded-2xl border border-[var(--border-subtle)] p-6 shadow-[0_14px_34px_-22px_rgba(28,24,20,0.14)]">
+              {/* Important Links Sidebar */}
+              <aside className="lg:col-span-4 bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] p-5 sm:p-6 shadow-[0_14px_34px_-22px_rgba(0,0,0,0.2)]">
                 <div className="flex items-center justify-between gap-2 pb-4 border-b border-[var(--border-subtle)]">
                   <div className="flex items-center gap-2">
-                    <BookOpen className="w-4 h-4 text-[#6E1B22]" />
-                    <h3 className="font-serif-display text-xl font-medium text-[#1C1814]">
+                    <BookOpen className="w-4 h-4 text-[var(--brand-text)]" />
+                    <h3 className="font-serif-display text-xl font-medium text-[var(--ink-primary)]">
                       Important Links
                     </h3>
                   </div>
-                  <span className="text-[11px] font-semibold text-[#7A6F64]">
+                  <span className="text-[11px] font-semibold text-[var(--ink-muted)]">
                     {importantLinks.length}
                   </span>
                 </div>
@@ -223,14 +220,16 @@ export default function App() {
                         href={link.href}
                         target="_blank"
                         rel="noreferrer"
-                        className="group flex items-center justify-between gap-3 py-3 text-sm text-[#2E2722] hover:text-[#6E1B22] transition-colors"
+                        className="group flex items-center justify-between gap-3 py-3 text-sm text-[var(--ink-primary)] hover:text-[var(--brand-text)] transition-colors"
                       >
-                        <span className="leading-snug font-medium">{link.label}</span>
+                        <span className="leading-snug font-medium min-w-0 break-words">
+                          {link.label}
+                        </span>
                         <span className="inline-flex items-center gap-1 shrink-0">
-                          <span className="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded bg-[#F2EDE4] text-[#6E6359]">
+                          <span className="text-[10px] font-semibold uppercase tracking-wide px-1.5 py-0.5 rounded bg-[var(--bg-chip)] text-[var(--ink-secondary)]">
                             {link.tag}
                           </span>
-                          <ArrowUpRight className="w-3.5 h-3.5 text-[#8E8378] group-hover:text-[#6E1B22] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+                          <ArrowUpRight className="w-3.5 h-3.5 text-[var(--ink-muted)] group-hover:text-[var(--brand-text)] transition-transform duration-150 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
                         </span>
                       </a>
                     </li>
@@ -241,7 +240,7 @@ export default function App() {
           </RevealBlock>
         </section>
 
-        {/* 4. Our Schedules & Routines (Interactive Clip-Path Hub) */}
+        {/* 4. Our Schedules & Routines */}
         <RevealBlock>
           <SchedulesHub />
         </RevealBlock>
@@ -257,63 +256,63 @@ export default function App() {
         </RevealBlock>
 
         {/* 7. Official CDE & Anti-Ragging Highlights */}
-        <section className="py-12 sm:py-16 bg-[#FAF8F4] border-b border-[var(--border-subtle)]">
+        <section className="py-12 sm:py-16 bg-[var(--bg-canvas)] border-b border-[var(--border-subtle)]">
           <RevealBlock className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-6">
             <a
               href="https://teluguuniversity.ac.in/wp-content/uploads/2026/01/website-2025-26-prospectus-telugu.pdf"
               target="_blank"
               rel="noreferrer"
-              className="group relative rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-white card-lift flex flex-col sm:flex-row"
+              className="group relative rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-surface)] card-lift flex flex-col sm:flex-row"
             >
-              <div className="sm:w-44 aspect-[16/10] sm:aspect-auto overflow-hidden bg-[#EAE3D7] shrink-0">
+              <div className="sm:w-44 aspect-[16/10] sm:aspect-auto overflow-hidden bg-[var(--bg-chip)] shrink-0">
                 <img
                   src={banners.cde}
                   alt="Centre for Distance Education"
                   className="w-full h-full object-cover img-zoom"
                 />
               </div>
-              <div className="p-5 flex flex-col justify-between gap-2">
+              <div className="p-5 flex flex-col justify-between gap-2 min-w-0">
                 <div>
-                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[#6E1B22]">
+                  <span className="text-[11px] font-semibold uppercase tracking-wider text-[var(--brand-text)]">
                     Centre for Distance Education
                   </span>
-                  <h3 className="font-serif-display text-xl font-medium text-[#1C1814] mt-1">
+                  <h3 className="font-serif-display text-xl font-medium text-[var(--ink-primary)] mt-1">
                     CDE Admissions 2025–26
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#5E544B] mt-1">
+                  <p className="text-xs sm:text-sm text-[var(--ink-secondary)] mt-1">
                     Open the official Telugu prospectus &amp; admission circular for distance learning programmes.
                   </p>
                 </div>
-                <span className="inline-flex items-center gap-1 text-xs font-semibold text-[#6E1B22]">
+                <span className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--brand-text)]">
                   Download Prospectus <ExternalLink className="w-3.5 h-3.5" />
                 </span>
               </div>
             </a>
 
-            <div className="rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-white flex flex-col sm:flex-row">
-              <div className="sm:w-44 aspect-[16/10] sm:aspect-auto overflow-hidden bg-[#EAE3D7] shrink-0">
+            <div className="rounded-2xl overflow-hidden border border-[var(--border-subtle)] bg-[var(--bg-surface)] flex flex-col sm:flex-row">
+              <div className="sm:w-44 aspect-[16/10] sm:aspect-auto overflow-hidden bg-[var(--bg-chip)] shrink-0">
                 <img
                   src={banners.antiRagging}
                   alt="Zero Tolerance Against Ragging"
                   className="w-full h-full object-cover"
                 />
               </div>
-              <div className="p-5 flex flex-col justify-between gap-2">
+              <div className="p-5 flex flex-col justify-between gap-2 min-w-0">
                 <div>
-                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-800">
+                  <span className="inline-flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
                     <ShieldCheck className="w-3.5 h-3.5" /> Safe Campus Initiative
                   </span>
-                  <h3 className="font-serif-display text-xl font-medium text-[#1C1814] mt-1">
+                  <h3 className="font-serif-display text-xl font-medium text-[var(--ink-primary)] mt-1">
                     Anti-Ragging Cell
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#5E544B] mt-1">
+                  <p className="text-xs sm:text-sm text-[var(--ink-secondary)] mt-1">
                     PSTU maintains a strict zero-tolerance policy against ragging across all five campuses.
                   </p>
                 </div>
                 <button
                   type="button"
                   onClick={() => setInquiryOpen(true)}
-                  className="inline-flex items-center gap-1 text-xs font-semibold text-[#6E1B22] hover:underline w-fit cursor-pointer"
+                  className="inline-flex items-center gap-1 text-xs font-semibold text-[var(--brand-text)] hover:underline w-fit cursor-pointer"
                 >
                   Contact University Office <ArrowRight className="w-3.5 h-3.5" />
                 </button>
@@ -329,7 +328,7 @@ export default function App() {
       </main>
 
       {/* 9. Official Footer */}
-      <footer className="bg-[#1C1412] text-[#E6DDD2]">
+      <footer className="bg-[var(--bg-footer)] text-[#E6DDD2]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10">
             <div className="lg:col-span-4 space-y-4">
@@ -355,7 +354,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setInquiryOpen(true)}
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-[#6E1B22] hover:bg-[#82222A] text-white text-xs font-semibold btn-press cursor-pointer"
+                className="inline-flex items-center gap-2 px-4 py-2 min-h-[40px] rounded-lg bg-[var(--brand-maroon)] hover:bg-[var(--brand-maroon-hover)] text-white text-xs font-semibold btn-press cursor-pointer"
               >
                 <Mail className="w-3.5 h-3.5" />
                 Send an Inquiry
@@ -422,8 +421,10 @@ export default function App() {
           </div>
 
           <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#A89B8D]">
-            <p>Copyright © 2026 All Rights Reserved. Potti Sreeramulu Telugu University.</p>
-            <div className="flex items-center gap-5">
+            <p className="text-center sm:text-left">
+              Copyright © 2026 All Rights Reserved. Potti Sreeramulu Telugu University.
+            </p>
+            <div className="flex flex-wrap items-center justify-center gap-5">
               <a href="#top" className="hover:text-white transition-colors">
                 Privacy Policy
               </a>

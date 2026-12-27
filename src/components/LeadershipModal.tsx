@@ -8,7 +8,6 @@ interface LeadershipModalProps {
   onClose: () => void;
 }
 
-/* Modals stay centered (transform-origin: center) and never start from scale(0) */
 export default function LeadershipModal({ leader, onClose }: LeadershipModalProps) {
   useEffect(() => {
     if (!leader) return;
@@ -27,7 +26,7 @@ export default function LeadershipModal({ leader, onClose }: LeadershipModalProp
           animate={{ opacity: 1 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.18, ease: [0.23, 1, 0.32, 1] }}
-          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-[#16100D]/60 backdrop-blur-[2px]"
+          className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-[#120D0B]/70 backdrop-blur-[2px]"
           onMouseDown={(e) => {
             if (e.target === e.currentTarget) onClose();
           }}
@@ -40,34 +39,41 @@ export default function LeadershipModal({ leader, onClose }: LeadershipModalProp
             animate={{ opacity: 1, scale: 1, y: 0 }}
             exit={{ opacity: 0, scale: 0.97, y: 8 }}
             transition={{ duration: 0.22, ease: [0.23, 1, 0.32, 1] }}
-            className="w-full max-w-2xl max-h-[85vh] overflow-y-auto bg-[#FAF8F4] rounded-2xl border border-[var(--border-subtle)] shadow-[0_32px_64px_-20px_rgba(22,16,13,0.45)]"
+            className="w-full max-w-2xl max-h-[88svh] overflow-y-auto bg-[var(--bg-surface)] rounded-2xl border border-[var(--border-subtle)] shadow-[0_32px_64px_-20px_rgba(0,0,0,0.5)]"
           >
-            <div className="sticky top-0 flex items-center justify-between px-6 py-4 bg-[#FAF8F4]/95 backdrop-blur-md border-b border-[var(--border-subtle)]">
-              <div>
-                <p className="text-[11px] font-semibold uppercase tracking-wider text-[#6E1B22]">
-                  {leader.role} · <span className="font-telugu">{leader.teluguRole}</span>
-                </p>
-                <h3 className="font-serif-display text-xl font-medium text-[#1C1814]">
-                  {leader.name}
-                </h3>
+            <div className="sticky top-0 flex items-center justify-between gap-3 px-5 sm:px-6 py-4 bg-[var(--bg-surface)]/95 backdrop-blur-md border-b border-[var(--border-subtle)]">
+              <div className="flex items-center gap-3 min-w-0">
+                <img
+                  src={leader.image}
+                  alt={leader.name}
+                  className="w-11 h-11 rounded-full object-cover ring-1 ring-[var(--brand-gold)]/50 bg-[var(--bg-chip)] shrink-0"
+                />
+                <div className="min-w-0">
+                  <p className="text-[11px] font-semibold uppercase tracking-wider text-[var(--brand-text)] truncate">
+                    {leader.role} · <span className="font-telugu">{leader.teluguRole}</span>
+                  </p>
+                  <h3 className="font-serif-display text-lg sm:text-xl font-medium text-[var(--ink-primary)] truncate">
+                    {leader.name}
+                  </h3>
+                </div>
               </div>
               <button
                 type="button"
                 onClick={onClose}
                 aria-label="Close message"
-                className="w-9 h-9 rounded-full hover:bg-[#EAE3D7] flex items-center justify-center text-[#352E28] btn-press cursor-pointer"
+                className="w-9 h-9 rounded-full hover:bg-[var(--bg-chip)] flex items-center justify-center text-[var(--ink-primary)] btn-press cursor-pointer shrink-0"
               >
                 <X className="w-4.5 h-4.5" />
               </button>
             </div>
 
-            <div className="p-6 space-y-4">
+            <div className="p-5 sm:p-6 space-y-4">
               {leader.fullMessage.map((para, i) => (
-                <p key={i} className="text-[15px] leading-relaxed text-[#3A322C]">
+                <p key={i} className="text-sm sm:text-[15px] leading-relaxed text-[var(--ink-secondary)]">
                   {para}
                 </p>
               ))}
-              <p className="pt-2 font-serif-display italic text-[#6E1B22] text-base">
+              <p className="pt-2 font-serif-display italic text-[var(--brand-text)] text-base">
                 – With best wishes, {leader.name}
               </p>
             </div>

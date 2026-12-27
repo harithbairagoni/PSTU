@@ -36,14 +36,14 @@ export default function GallerySection() {
   const current = lightboxIndex !== null ? items[lightboxIndex] : null;
 
   return (
-    <section id="gallery" className="py-16 sm:py-24 bg-[#FAF8F4]">
+    <section id="gallery" className="py-14 sm:py-24 bg-[var(--bg-canvas)]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
           <div>
-            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[#6E1B22]">
+            <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--brand-text)]">
               Official Campus Photography
             </p>
-            <h2 className="font-serif-display text-3xl sm:text-4xl font-medium text-[#1C1814] mt-2 tracking-[-0.02em]">
+            <h2 className="font-serif-display text-3xl sm:text-4xl font-medium text-[var(--ink-primary)] mt-2 tracking-[-0.02em]">
               Gallery
             </h2>
           </div>
@@ -57,10 +57,10 @@ export default function GallerySection() {
                   setCategory(cat);
                   setLightboxIndex(null);
                 }}
-                className={`px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-medium transition-colors btn-press cursor-pointer ${
+                className={`px-3.5 py-2 min-h-[38px] rounded-full text-xs sm:text-sm font-medium transition-colors btn-press cursor-pointer ${
                   category === cat
-                    ? 'bg-[#6E1B22] text-white'
-                    : 'bg-white border border-[var(--border-subtle)] text-[#3E362F] hover:border-[#6E1B22]/40'
+                    ? 'bg-[var(--brand-maroon)] text-white'
+                    : 'bg-[var(--bg-surface)] border border-[var(--border-subtle)] text-[var(--ink-primary)] hover:border-[var(--brand-gold)]'
                 }`}
               >
                 {cat}
@@ -69,7 +69,6 @@ export default function GallerySection() {
           </div>
         </div>
 
-        {/* Clean photography grid — no cluttered captions underneath visuals */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {items.map((item, idx) => (
             <button
@@ -77,7 +76,7 @@ export default function GallerySection() {
               type="button"
               onClick={() => setLightboxIndex(idx)}
               aria-label={`View photo: ${item.title}`}
-              className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#EAE3D7] border border-[var(--border-subtle)] text-left cursor-pointer"
+              className="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[var(--bg-chip)] border border-[var(--border-subtle)] text-left cursor-pointer"
             >
               <img
                 src={item.src}
@@ -98,7 +97,7 @@ export default function GallerySection() {
       {/* Lightbox */}
       {current && (
         <div
-          className="fixed inset-0 z-50 bg-[#120D0B]/92 backdrop-blur-sm flex items-center justify-center p-4"
+          className="fixed inset-0 z-50 bg-[#120D0B]/94 backdrop-blur-sm flex items-center justify-center p-4"
           onMouseDown={(e) => {
             if (e.target === e.currentTarget) setLightboxIndex(null);
           }}
@@ -110,7 +109,7 @@ export default function GallerySection() {
             type="button"
             onClick={() => setLightboxIndex(null)}
             aria-label="Close lightbox"
-            className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/12 hover:bg-white/22 text-white flex items-center justify-center btn-press cursor-pointer"
+            className="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center btn-press cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
@@ -119,20 +118,20 @@ export default function GallerySection() {
             type="button"
             onClick={() => setLightboxIndex((i) => (i === null ? 0 : (i - 1 + items.length) % items.length))}
             aria-label="Previous image"
-            className="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/12 hover:bg-white/22 text-white flex items-center justify-center btn-press cursor-pointer"
+            className="absolute left-3 sm:left-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center btn-press cursor-pointer"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
 
-          <div className="max-w-5xl w-full flex flex-col items-center gap-4">
+          <div className="max-w-5xl w-full flex flex-col items-center gap-4 px-10 sm:px-0">
             <img
               src={current.src}
               alt={current.title}
-              className="max-h-[78vh] w-auto max-w-full rounded-xl object-contain shadow-2xl"
+              className="max-h-[76vh] w-auto max-w-full rounded-xl object-contain shadow-2xl"
             />
-            <div className="text-center text-white/90 text-sm">
+            <div className="text-center text-white/90 text-xs sm:text-sm">
               <span className="font-medium">{current.title}</span>
-              <span className="text-white/50 ml-3 tabular-nums">
+              <span className="text-white/55 ml-3 tabular-nums">
                 {(lightboxIndex ?? 0) + 1} / {items.length}
               </span>
             </div>
@@ -142,7 +141,7 @@ export default function GallerySection() {
             type="button"
             onClick={() => setLightboxIndex((i) => (i === null ? 0 : (i + 1) % items.length))}
             aria-label="Next image"
-            className="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/12 hover:bg-white/22 text-white flex items-center justify-center btn-press cursor-pointer"
+            className="absolute right-3 sm:right-6 w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center btn-press cursor-pointer"
           >
             <ChevronRight className="w-5 h-5" />
           </button>

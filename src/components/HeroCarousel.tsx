@@ -31,7 +31,7 @@ export default function HeroCarousel({ slides, university }: HeroCarouselProps) 
   return (
     <section
       id="top"
-      className="relative w-full min-h-[580px] sm:h-[calc(100svh-112px)] sm:min-h-[600px] sm:max-h-[840px] overflow-hidden bg-[#1C1613]"
+      className="relative w-full h-auto min-h-[540px] sm:h-[calc(100svh-112px)] sm:min-h-[600px] sm:max-h-[840px] overflow-hidden bg-[#16100D]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       aria-label="Campus showcase"

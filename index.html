@@ -14,10 +14,13 @@
       href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#FAF8F4" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#120E0C" media="(prefers-color-scheme: dark)" />
     <link rel="icon" type="image/png" href="/images/pstu/official-emblem.png" />
     <link rel="apple-touch-icon" href="/images/pstu/official-emblem.png" />
   </head>
-  <body class="bg-[#FAF8F4] text-[#1C1814] antialiased selection:bg-[#7A1E24]/15 selection:text-[#7A1E24]">
+  <body class="bg-[var(--bg-canvas)] text-[var(--ink-primary)] antialiased selection:bg-[#6E1B22]/20 selection:text-[var(--brand-text)]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -127,18 +127,7 @@ body {
   transition: opacity 160ms var(--ease-out), transform 180ms var(--ease-out);
 }
 
-/* Hero non-uniform staggered entrance (one-shot on load) */
-@keyframes heroRise {
-  from {
-    opacity: 0;
-    transform: translateY(14px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
+/* Hero "Lamp & Palm-Leaf" choreography — compositor-only */
 @keyframes heroFade {
   from {
     opacity: 0;
@@ -148,20 +137,126 @@ body {
   }
 }
 
+@keyframes heroTitleUnveil {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 100% 0);
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0);
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroRiseNext {
+  from {
+    opacity: 0;
+    transform: translate3d(14px, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroRisePrev {
+  from {
+    opacity: 0;
+    transform: translate3d(-14px, 6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes heroSealEnter {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes heroKenBurns {
+  from {
+    transform: scale(1.06);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+@keyframes heroProgressSweep {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.hero-kicker {
+  animation: heroFade 360ms ease both;
+}
+
+.hero-title-unveil {
+  animation: heroTitleUnveil 560ms var(--ease-out) 40ms both;
+}
+
+.hero-telugu[data-dir='next'] {
+  animation: heroRiseNext 480ms var(--ease-out) 110ms both;
+}
+
+.hero-telugu[data-dir='prev'] {
+  animation: heroRisePrev 480ms var(--ease-out) 110ms both;
+}
+
+.hero-desc[data-dir='next'] {
+  animation: heroRiseNext 440ms var(--ease-out) 160ms both;
+}
+
+.hero-desc[data-dir='prev'] {
+  animation: heroRisePrev 440ms var(--ease-out) 160ms both;
+}
+
+.hero-ctas {
+  animation: heroRiseNext 420ms var(--ease-out) 210ms both;
+}
+
+.hero-seal-enter {
+  animation: heroSealEnter 600ms var(--ease-out) 120ms both;
+}
+
+.hero-kenburns {
+  animation: heroKenBurns 6200ms linear forwards;
+}
+
+.hero-progress-fill {
+  transform-origin: left center;
+  animation: heroProgressSweep 6200ms linear forwards;
+}
+
+/* Keep legacy class aliases for safety */
 .hero-lead {
-  animation: heroRise 580ms var(--ease-out) both;
+  animation: heroTitleUnveil 560ms var(--ease-out) both;
 }
 
 .hero-support-1 {
-  animation: heroRise 520ms var(--ease-out) 80ms both;
+  animation: heroRiseNext 480ms var(--ease-out) 110ms both;
 }
 
 .hero-support-2 {
-  animation: heroRise 480ms var(--ease-out) 140ms both;
+  animation: heroRiseNext 420ms var(--ease-out) 210ms both;
 }
 
 .hero-decor {
-  animation: heroFade 400ms ease both;
+  animation: heroFade 360ms ease both;
 }
 
 /* Flash News ticker — constant linear motion, pause on hover */
@@ -196,7 +291,7 @@ body {
 }
 
 .heritage-ring {
-  animation: heritageSpin 36s linear infinite;
+  animation: heritageSpin 48s linear infinite;
 }
 
 /* Scrollbar polish */
@@ -229,8 +324,20 @@ body {
   .hero-lead,
   .hero-support-1,
   .hero-support-2,
-  .hero-decor {
-    animation: heroFade 220ms ease both;
+  .hero-decor,
+  .hero-kicker,
+  .hero-title-unveil,
+  .hero-telugu,
+  .hero-desc,
+  .hero-ctas,
+  .hero-seal-enter {
+    animation: heroFade 220ms ease both !important;
+    transform: none !important;
+    clip-path: none !important;
+  }
+  .hero-kenburns,
+  .hero-progress-fill {
+    animation: none !important;
     transform: none !important;
   }
   .ticker-track {
